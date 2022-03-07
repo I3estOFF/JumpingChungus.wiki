@@ -1,5 +1,9 @@
 Welcome to the JumpingChungus wiki!
+***
+
 Rozpoczynamy projekt gry platformowej!
+***
+
 Skład grupy: Cezary Hajduk, Maciek Wodnicki, Szymon Romanowicz
 Wstępny tytuł gry ,,JumpingChungus”
 Rodzaj aplikacji: desktopowa
